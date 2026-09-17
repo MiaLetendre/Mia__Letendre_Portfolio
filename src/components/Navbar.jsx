@@ -9,21 +9,21 @@ const Navbar = () => {
           <p className = "text-black text-lg">AH</p>
         </NavLink>
         */}
-        <nav className = "flex justify-center items-center text-lg gap-5 font-sosonormal lg:rounded-lg bg-arcane-violet p-2 shadow-md hover:shadow-lg transition-shadow duration-300">
-            <NavLink to = "/" className = {({ isActive }) => (isActive ? 'text-arcane-violet  font-bold transition-colors duration-300': 'hover:text-arcane-violet font-bold transition-colors duration-300')}>
-            <p className = "w-32 h-12 bg-white rounded-lg flex items-center justify-center text-xl shadow-md hover:shadow-lg transition-shadow duration-300">Home</p>
+        <nav className = "flex justify-center items-center text-lg gap-5 font-sosonormal lg:rounded-lg p-2 ">
+            <NavLink to = "/" className = {({ isActive }) => (isActive ? 'text-white  font-bold transition-colors duration-300': 'hover:text-white font-bold transition-colors duration-300')}>
+            <p className = "w-32 h-12 bg-arcane-violet rounded-lg flex items-center justify-center text-3xl shadow-md hover:shadow-lg transition-shadow duration-300">Home</p>
           </NavLink>
-          <NavLink to = "/about" className = {({ isActive }) => (isActive ?  'text-arcane-violet  font-bold transition-colors duration-300': 'hover:text-arcane-violet font-bold transition-colors duration-300' )}>
-            <p className = "w-32 h-12 bg-white rounded-lg flex items-center justify-center text-xl shadow-md hover:shadow-lg transition-shadow duration-300">About</p>
+          <NavLink to = "/about" className = {({ isActive }) => (isActive ?  'text-white  font-bold transition-colors duration-300': 'hover:text-white font-bold transition-colors duration-300' )}>
+            <p className = "w-32 h-12 bg-arcane-violet rounded-lg flex items-center justify-center text-3xl shadow-md hover:shadow-lg transition-shadow duration-300">About</p>
           </NavLink>
-          <NavLink to = "/projects" className =  {({ isActive }) => (isActive ? 'text-arcane-violet  font-bold transition-colors duration-300': 'hover:text-arcane-violet font-bold transition-colors duration-300')}>
-            <p className = "w-32 h-12 bg-white rounded-lg flex items-center justify-center text-xl shadow-md hover:shadow-lg transition-shadow duration-300">Projects</p>
+          <NavLink to = "/projects" className =  {({ isActive }) => (isActive ? 'text-white  font-bold transition-colors duration-300': 'hover:text-white font-bold transition-colors duration-300')}>
+            <p className = "w-32 h-12 bg-arcane-violet rounded-lg flex items-center justify-center text-3xl shadow-md hover:shadow-lg transition-shadow duration-300">Projects</p>
           </NavLink>
-          <NavLink to = "/proficiencies" className =  {({ isActive }) => (isActive ? 'text-arcane-violet  font-bold transition-colors duration-300': 'hover:text-arcane-violet font-bold transition-colors duration-300')}>
-            <p className = "w-32 h-12 bg-white rounded-lg flex items-center justify-center text-xl shadow-md hover:shadow-lg transition-shadow duration-300">Proficiencies</p>
+          <NavLink to = "/proficiencies" className =  {({ isActive }) => (isActive ? 'text-white  font-bold transition-colors duration-300': 'hover:text-white font-bold transition-colors duration-300')}>
+            <p className = "w-32 h-12 bg-arcane-violet rounded-lg flex items-center justify-center text-3xl shadow-md hover:shadow-lg transition-shadow duration-300">Proficiencies</p>
           </NavLink>
-          <NavLink to = "/contact" className =  {({ isActive }) => (isActive ? 'text-arcane-violet  font-bold transition-colors duration-300': ' hover:text-arcane-violet font-bold transition-colors duration-300')}>
-            <p className = "w-32 h-12 bg-white rounded-lg flex items-center justify-center text-xl shadow-md hover:shadow-lg transition-shadow duration-300">Contact</p>
+          <NavLink to = "/contact" className =  {({ isActive }) => (isActive ? 'text-white transition-colors duration-300': ' hover:text-white font-bold transition-colors duration-300')}>
+            <p className = "w-32 h-12 bg-arcane-violet rounded-lg flex items-center justify-center text-3xl shadow-md hover:shadow-lg transition-shadow duration-300">Contact</p>
           </NavLink>
         </nav>
     </header>
